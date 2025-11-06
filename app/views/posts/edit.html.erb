@@ -1,0 +1,23 @@
+<h2>Edit Post</h2>
+
+<%= form_with model: @post, local: true do |form| %>
+  <div>
+    <%= form.label :Title %> <br>
+    <%= form.text_field :title %>
+  </div>
+
+  <div>
+    <br>
+    <%= form.label :Body %> <br> 
+    <%= form.text_area :body %>
+  </div>
+
+  <div>
+    <br>
+    <%= form.submit "Update"%>
+  </div>
+<% end %>
+<br>
+<%= link_to "Back", post_path(@post) %>
+
+
